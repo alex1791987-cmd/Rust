@@ -1,0 +1,154 @@
+﻿  main.cpp
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319: '~': zero extending 'T' to 'T' of greater size
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         with
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         [
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:             T=uint32_t
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         ]
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         and
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         [
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:             T=uintptr_t
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         ]
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(52,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(78,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(60,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(104,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(86,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(126,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(112,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(133,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(99,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(100,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(101,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(102,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(135,6): warning C4552: '/': result of expression not used
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(136,6): warning C4552: '/': result of expression not used
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(137,6): warning C4552: '/': result of expression not used
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(200,6): warning C4552: '/': result of expression not used
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(201,6): warning C4552: '/': result of expression not used
+  (compiling source file 'main.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\vector.hpp(12,9): warning C4005: 'M_PI': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(7,9):
+      see previous definition of 'M_PI'
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\vector.hpp(142,14): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  overlay.cpp
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319: '~': zero extending 'T' to 'T' of greater size
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         with
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         [
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:             T=uint32_t
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         ]
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         and
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         [
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:             T=uintptr_t
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(27,88): warning C4319:         ]
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(52,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(78,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(60,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(104,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(86,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(126,32): warning C4244: 'argument': conversion from 'uint64_t' to 'int32_t', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(112,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\decryption.h(133,28): warning C4101: 'edx': unreferenced local variable
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(99,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(100,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(101,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(102,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(135,6): warning C4552: '/': result of expression not used
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(136,6): warning C4552: '/': result of expression not used
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(137,6): warning C4552: '/': result of expression not used
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(200,6): warning C4552: '/': result of expression not used
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(201,6): warning C4552: '/': result of expression not used
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\vector.hpp(12,9): warning C4005: 'M_PI': macro redefinition
+  (compiling source file 'overlay/overlay.cpp')
+      C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\math.h(7,9):
+      see previous definition of 'M_PI'
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\vector.hpp(142,14): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\sdk.h(95,48): error C2653: 'window': is not a class or namespace name
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\sdk.h(95,56): error C2065: 'width': undeclared identifier
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\sdk.h(96,49): error C2653: 'window': is not a class or namespace name
+  (compiling source file 'overlay/overlay.cpp')
+  
+C:\Users\Squit\Downloads\rust ext base (1)\rust ext base\sdk\sdk.h(96,57): error C2065: 'height': undeclared identifier
+  (compiling source file 'overlay/overlay.cpp')
+  
